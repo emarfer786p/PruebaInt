@@ -7,5 +7,7 @@ public class PruebaInt {
         int b= 2;
         int result = a+b;
 
+        int d = 4;
+
     }
 }
