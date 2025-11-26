@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5db6f0ef-edb4-4d66-8607-a5fa8b8bb21c" name="Changes" comment="Añado suma">
+    <list default="true" id="5db6f0ef-edb4-4d66-8607-a5fa8b8bb21c" name="Changes" comment="Añado variable d">
       <change beforePath="$PROJECT_DIR$/src/PruebaInt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PruebaInt.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,6 +20,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory"><![CDATA[{
@@ -46,7 +51,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "desarrollo",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
@@ -83,7 +88,15 @@
       <option name="project" value="LOCAL" />
       <updated>1764182216501</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Añado variable d">
+      <option name="closed" value="true" />
+      <created>1764182497247</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1764182497247</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -101,6 +114,7 @@
     <MESSAGE value="Inicio del proyecto" />
     <MESSAGE value="Añado variable a" />
     <MESSAGE value="Añado suma" />
-    <option name="LAST_COMMIT_MESSAGE" value="Añado suma" />
+    <MESSAGE value="Añado variable d" />
+    <option name="LAST_COMMIT_MESSAGE" value="Añado variable d" />
   </component>
 </project>
